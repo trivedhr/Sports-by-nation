@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Sports by Nation</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <h1>Sports by Nation</h1>
+    <p class="sub">The most played and followed sports in every country, and why.</p>
+  </header>
+
+  <main>
+    <section class="controls" aria-label="Filters">
+      <input id="search" type="search" placeholder="Search a country or sport…" aria-label="Search" />
+      <select id="region" aria-label="Region"><option value="">All regions</option></select>
+      <select id="sport" aria-label="Top sport"><option value="">Any top sport</option></select>
+      <span id="count" class="count"></span>
+    </section>
+
+    <section aria-label="Summary">
+      <h2>Number one sport by country</h2>
+      <div id="summary" class="summary"></div>
+    </section>
+
+    <section aria-label="Countries">
+      <div id="grid" class="grid"></div>
+    </section>
+  </main>
+
+  <footer>
+    Popularity is approximate and mixes how many people play with how many follow. Corrections are welcome.
+  </footer>
+
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
