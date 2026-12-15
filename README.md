@@ -20,6 +20,21 @@ python3 -m http.server 8000
 # then open http://localhost:8000
 ```
 
+## Sport folders
+
+Every sport has its own folder under [`sports/`](sports/) (62 in total), for example
+[`sports/cricket/`](sports/cricket/). Each folder holds:
+
+- `index.html`: a page listing the countries where the sport is number one and where it is also major
+- `README.md`: the same list as a table, readable directly on GitHub
+
+[`sports/README.md`](sports/README.md) indexes them all. Sport names on the main page link to these pages.
+The folders are generated from `data.js`; after editing the data, run:
+
+```bash
+node scripts/build-sports.js
+```
+
 ## Data
 
 All data lives in [`data.js`](data.js). Each entry has an ISO code, name,

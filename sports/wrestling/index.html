@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Wrestling | Sports by Nation</title>
+  <link rel="stylesheet" href="../../style.css" />
+</head>
+<body data-sport="Wrestling">
+  <header>
+    <p class="crumbs"><a href="../../index.html">Sports by Nation</a> / <a href="../index.html">All sports</a></p>
+    <h1>Wrestling</h1>
+    <p class="sub">Number one sport in 0 countries, and a major sport in 6 more.</p>
+  </header>
+  <main>
+    <section class="controls" aria-label="Filters">
+      <input id="search" type="search" placeholder="Search a country…" aria-label="Search" />
+      <select id="region" aria-label="Region"><option value="">All regions</option></select>
+      <span id="count" class="count"></span>
+    </section>
+    <section id="top-section"><h2>Number one sport in</h2><div id="top" class="grid"></div></section>
+    <section id="also-section"><h2>Also a major sport in</h2><div id="also" class="grid"></div></section>
+  </main>
+  <footer>Popularity is approximate and mixes how many people play with how many follow.</footer>
+  <script src="../../data.js"></script>
+  <script src="../../sport.js"></script>
+</body>
+</html>

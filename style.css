@@ -43,3 +43,13 @@ h2 { font-size: 1.1rem; margin: 24px 0 10px; }
 .card p { margin: 0; font-size: 0.9rem; color: var(--muted); }
 .empty { color: var(--muted); }
 footer { color: var(--muted); font-size: 0.85rem; padding-bottom: 32px; }
+
+a { color: var(--accent); text-decoration: none; }
+a:hover { text-decoration: underline; }
+.crumbs { margin: 0 0 6px; font-size: 0.9rem; }
+.sports li a { color: inherit; }
+.sport-index { display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 10px; margin: 10px 0 30px; }
+.sport-link { display: flex; flex-direction: column; background: var(--card); border: 1px solid var(--border);
+              border-radius: 10px; padding: 12px 14px; color: var(--text); }
+.sport-link:hover { border-color: var(--accent); text-decoration: none; }
+.sport-link span { color: var(--muted); font-size: 0.85rem; }

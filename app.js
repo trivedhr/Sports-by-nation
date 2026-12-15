@@ -49,7 +49,7 @@
           <h3><span class="flag" aria-hidden="true">${flag(d.c)}</span>${esc(d.n)}</h3>
           <div class="region">${esc(d.r)}</div>
           <ul class="sports">${d.s
-            .map((s, i) => `<li class="${i === 0 ? "top" : ""}">${esc(s)}</li>`)
+            .map((s, i) => `<li class="${i === 0 ? "top" : ""}"><a href="sports/${(window.SPORT_SLUGS || {})[s]}/index.html">${esc(s)}</a></li>`)
             .join("")}</ul>
           <p>${esc(d.w)}</p>
         </article>`
